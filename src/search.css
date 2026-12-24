@@ -1,0 +1,138 @@
+html[data-alpine] :is(body, .plsC5e, .o3j99, #gb, .acUsEb, .RqyYHe, .AorTac) {
+  background-color: transparent !important;
+}
+html[data-alpine]
+  :is(
+    #sI1XGe > *,
+    .o3j99.LLD4me > *,
+    #fbar,
+    #SIvCob,
+    #gbwa,
+    [role="contentinfo"],
+    #prm,
+    .FPdoLc,
+    .acUsEb.gwogMd
+  ) {
+  display: none !important;
+}
+html[data-alpine] :is(#sI1XGe, .o3j99.LLD4me) {
+  pointer-events: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+}
+html[data-alpine] .alpine-search {
+  position: fixed !important;
+  top: calc(var(--at) - var(--ah) / 2) !important;
+  left: calc((100vw - var(--aw)) / 2) !important;
+  width: var(--aw) !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-width: 0 !important;
+}
+html[data-alpine] .alpine-search .RNNXgb {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+  min-height: var(--ah) !important;
+  align-items: center !important;
+}
+html[data-alpine]
+  .alpine-search:not(.emcav):not(:has([aria-expanded="true"]))
+  .RNNXgb {
+  background: var(--glass) !important;
+  backdrop-filter: blur(20px) saturate(115%);
+  -webkit-backdrop-filter: blur(20px) saturate(115%);
+  box-shadow: var(--shade) !important;
+  border: 1px solid var(--rim) !important;
+  border-radius: 28px !important;
+}
+html[data-alpine]
+  .alpine-search:not(.emcav):not(:has([aria-expanded="true"]))
+  .RNNXgb
+  :is([name="q"], svg, span, div) {
+  color: #373141 !important;
+  caret-color: #383040;
+}
+html[data-alpine]
+  .alpine-search
+  .RNNXgb
+  :is(.SDkEP, .dRYYxd, .ywK6Rd, .a4bIc, .Jg3Gue) {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html[data-alpine] .alpine-search .RNNXgb .SDkEP {
+  align-items: center;
+  width: 100%;
+  padding: 0 8px 0 16px !important;
+  box-sizing: border-box;
+}
+html[data-alpine] .alpine-search .SDkEP .XCTQH {
+  display: none !important;
+}
+html[data-alpine] .alpine-search .RNNXgb [name="q"] {
+  font-size: 16px !important;
+  line-height: 22px !important;
+}
+html[data-alpine] .alpine-search .RNNXgb textarea[name="q"] {
+  padding-top: 11px !important;
+  border-bottom: 11px solid transparent !important;
+  box-sizing: content-box !important;
+}
+html[data-alpine] .alpine-search [name="q"]::placeholder {
+  opacity: 0.82;
+  color: inherit;
+}
+html[data-alpine] .alpine-search .RNNXgb .dRYYxd {
+  height: calc(var(--ah) - 2px) !important;
+  align-items: center;
+}
+html[data-alpine] .alpine-search .dRYYxd svg {
+  width: 21px !important;
+  height: 21px !important;
+}
+html[data-alpine] .alpine-loupe {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 20px;
+  height: 32px;
+  padding: 0;
+  margin: 0 12px 0 1px;
+  cursor: pointer;
+  background: none;
+  color: inherit;
+  border: 0;
+  opacity: 0.78;
+}
+html[data-alpine] .alpine-loupe svg {
+  display: block;
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+html[data-alpine]
+  :is(
+    #fbar,
+    footer,
+    #SIvCob,
+    #prm,
+    #gbwa,
+    [role="contentinfo"],
+    .acUsEb.gwogMd,
+    .FPdoLc,
+    #gb a[href*="mail.google."],
+    #gb a[href*="imghp"],
+    .RNNXgb [aria-label*="keyboard" i],
+    form button:has(.lTxWLe),
+    form a[href*="udm=50"]
+  ) {
+  display: none !important;
+}
+html[data-alpine] {
+  background: var(--alpine-first, #232633) !important;
+}

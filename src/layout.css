@@ -1,0 +1,35 @@
+:root {
+  --ah: clamp(48px, 5.75svh, 54px);
+  --at: 44svh;
+  --aw: min(calc(100vw - 42px), clamp(490px, 44.5vw, 632px));
+  --ag: clamp(18px, 2.55svh, 27px);
+  --al: min(52%, 35svh, 320px);
+  --glass: rgba(255, 251, 249, 0.42);
+  --rim: rgba(255, 255, 255, 0.5);
+  --shade: 0 4px 18px rgba(49, 31, 59, 0.095);
+}
+:root[data-alpine-dark] {
+  --glass: rgba(253, 249, 250, 0.66);
+}
+@media (max-aspect-ratio: 1/1) {
+  :root {
+    --at: 43svh;
+    --al: min(58%, 30svh, 274px);
+  }
+}
+@media (min-aspect-ratio: 19/10) {
+  :root {
+    --at: 46svh;
+    --aw: min(61vw, 72svh, 610px);
+    --al: min(50%, 33svh, 292px);
+  }
+}
+@media (max-height: 520px) {
+  :root {
+    --ah: 46px;
+    --at: 49svh;
+    --ag: 14px;
+    --aw: min(87vw, 500px);
+    --al: min(48%, 37svh);
+  }
+}

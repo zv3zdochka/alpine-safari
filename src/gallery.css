@@ -1,0 +1,143 @@
+.wall {
+  transition: opacity 0.42s ease;
+  z-index: 0;
+}
+.wall.pending {
+  transition: none;
+}
+.wall.current {
+  z-index: 1;
+}
+main {
+  width: var(--aw);
+  height: var(--ah);
+  top: var(--at);
+  z-index: 2;
+}
+main .logo {
+  width: var(--al);
+  bottom: calc(100% + var(--ag));
+}
+.logo svg {
+  filter: none;
+}
+body[data-dark] .logo svg {
+  filter: drop-shadow(0 0 1px #fff2)
+    drop-shadow(0 1px 5px rgba(255, 255, 255, 0.08));
+}
+#picker {
+  width: min(1060px, 93vw);
+  max-width: 93vw;
+  max-height: 86svh;
+  padding: 0;
+  background: rgba(249, 248, 247, 0.97);
+  color: #252834;
+  scrollbar-width: thin;
+}
+#picker section {
+  padding: 0 24px 24px;
+}
+#picker header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  padding: 18px 0;
+  background: #f9f8f7;
+  z-index: 1;
+}
+#picker h2 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: -0.4px;
+}
+#picker small {
+  font-weight: 450;
+  color: #706d77;
+  font-size: 14px;
+  margin-left: 5px;
+}
+#closePicker {
+  font-size: 22px;
+  background: #0001;
+  width: 30px;
+  height: 30px;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
+}
+#tiles {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px 14px;
+}
+#tiles button {
+  scroll-margin: 90px 0 16px;
+  padding: 0;
+  margin: 0;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  position: relative;
+}
+#tiles span {
+  font-variant-numeric: tabular-nums;
+  color: #827f89;
+  margin-right: 3px;
+  font-size: 12px;
+}
+#tiles img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 380/212;
+  border-radius: 10px;
+  margin-bottom: 7px;
+  object-fit: cover;
+}
+#tiles button:hover img {
+  filter: brightness(0.91);
+}
+#tiles button[aria-pressed="true"]:after {
+  content: "✓";
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  line-height: 21px;
+  width: 21px;
+  background: white;
+  color: #1b273d;
+  border-radius: 50%;
+  box-shadow: 0 1px 6px #0002;
+  text-align: center;
+}
+#tiles button:focus-visible img {
+  outline: 2px solid #3376cf;
+  outline-offset: -2px;
+}
+#tiles button[aria-pressed="true"] {
+  color: #226bc3;
+}
+@media (max-width: 930px) {
+  #tiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  #tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #picker section {
+    padding: 0 14px 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wall {
+    transition: none;
+  }
+}

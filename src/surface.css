@@ -1,0 +1,117 @@
+:host {
+  all: initial;
+  font:
+    16px -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  --ink: #383040;
+  color: var(--ink);
+  direction: ltr;
+}
+* {
+  box-sizing: border-box;
+}
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+button:focus-visible {
+  outline: 2px solid #3376cf;
+  outline-offset: 3px;
+}
+.wall {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  opacity: 0;
+}
+.wall.current {
+  opacity: 1;
+}
+.wall,
+.wall.current {
+  z-index: -1;
+}
+.wall.current[data-initial] {
+  transition: none;
+}
+main {
+  position: fixed;
+  pointer-events: none;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: auto;
+  color: #192034;
+}
+.logo svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+:host([data-dark]) .logo {
+  color: #fffaf0;
+}
+#status {
+  position: absolute;
+  top: calc(100% + 15px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90vw;
+  pointer-events: auto;
+  text-align: center;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  background: #142134da;
+  color: white;
+  padding: 8px 16px;
+}
+#status:empty {
+  display: none;
+}
+#picker {
+  border: 0;
+  border-radius: 22px;
+  box-shadow: 0 20px 80px #11182747;
+  font:
+    16px -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+#picker::backdrop {
+  background: #121c3044;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+#picker header {
+  gap: 16px;
+}
+#picker h2 {
+  flex: 1;
+}
+#closePicker {
+  line-height: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

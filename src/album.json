@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Warm Windows",
+    "position": "72% 45%",
+    "dark": false,
+    "colors": "#998ec8,#c598a4,#59618b,#6e6483"
+  },
+  {
+    "title": "Fuji Express",
+    "position": "30% 46%",
+    "dark": false,
+    "colors": "#99c3d1,#d4e7e2,#c4d2c9,#89a4a0"
+  },
+  {
+    "title": "Golden Lookout",
+    "position": "23% 47%",
+    "dark": false,
+    "colors": "#db985b,#edad64,#c56d36,#722c22"
+  },
+  {
+    "title": "First Lift",
+    "position": "63% 44%",
+    "dark": false,
+    "colors": "#deb4d3,#ddaebb,#a594bc,#908bbc"
+  },
+  {
+    "title": "May Hills",
+    "position": "26% 48%",
+    "dark": false,
+    "colors": "#b9e8d3,#c8e0be,#bed2b0,#809d55"
+  },
+  {
+    "title": "Northern Lights",
+    "position": "26% 42%",
+    "dark": true,
+    "colors": "#167383,#44b2b4,#49909c,#266572"
+  },
+  {
+    "title": "North Cape",
+    "position": "75% 48%",
+    "dark": false,
+    "colors": "#afc2c5,#d0cdc2,#9fa29c,#77746e"
+  },
+  {
+    "title": "Kyoto in Bloom",
+    "position": "73% 46%",
+    "dark": false,
+    "colors": "#c09abd,#eab0bf,#9d7a97,#73525b"
+  },
+  {
+    "title": "Beyond the Horizon",
+    "position": "45% 48%",
+    "dark": false,
+    "colors": "#d7a3bf,#dd948a,#b96768,#894b47"
+  },
+  {
+    "title": "Still Water",
+    "position": "50% 48%",
+    "dark": false,
+    "colors": "#93bcb4,#97c0b8,#4f8e89,#3e7f79"
+  },
+  {
+    "title": "Tuscan Breeze",
+    "position": "66% 45%",
+    "dark": false,
+    "colors": "#83a6c3,#d1d5d4,#c5b193,#bf8c4b"
+  },
+  {
+    "title": "Rings of Saturn",
+    "position": "67% 38%",
+    "dark": true,
+    "colors": "#6a4b86,#bd7c9f,#d18d9a,#6e5382"
+  },
+  {
+    "title": "Red Maples",
+    "position": "21% 46%",
+    "dark": false,
+    "colors": "#e7a378,#e6c099,#ad847e,#aa5d43"
+  },
+  {
+    "title": "Above the Clouds",
+    "position": "32% 41%",
+    "dark": false,
+    "colors": "#c2b3db,#eac1c5,#ebc1bd,#c698b3"
+  },
+  {
+    "title": "Bay Lights",
+    "position": "77% 42%",
+    "dark": true,
+    "colors": "#37487e,#7a7aa6,#716a85,#49485b"
+  },
+  {
+    "title": "Bernina",
+    "position": "32% 44%",
+    "dark": false,
+    "colors": "#adbfdb,#e1cdc4,#9ba8b4,#6b8085"
+  },
+  {
+    "title": "White Terraces",
+    "position": "82% 44%",
+    "dark": false,
+    "colors": "#a3c6f1,#e4e3e0,#c1bbcf,#7e85ae"
+  },
+  {
+    "title": "Star Pass",
+    "position": "16% 44%",
+    "dark": true,
+    "colors": "#343d85,#9b79bb,#ba8db3,#50577c"
+  },
+  {
+    "title": "Tea Hills",
+    "position": "15% 44%",
+    "dark": false,
+    "colors": "#e7d5b9,#fce5b9,#cdc6a1,#6f9143"
+  },
+  {
+    "title": "Northern Harbor",
+    "position": "78% 44%",
+    "dark": false,
+    "colors": "#919cd4,#b6acca,#9891ac,#586080"
+  },
+  {
+    "title": "Sea of Sand",
+    "position": "11% 44%",
+    "dark": false,
+    "colors": "#d85f79,#f89488,#d48887,#b86761"
+  },
+  {
+    "title": "Waterfall Valley",
+    "position": "89% 44%",
+    "dark": false,
+    "colors": "#d3b2c4,#d7b09c,#a39d8a,#737b59"
+  },
+  {
+    "title": "Provence",
+    "position": "82% 44%",
+    "dark": false,
+    "colors": "#e6b3ab,#fcc89b,#bda69f,#7a698b"
+  },
+  {
+    "title": "Glacial Lagoon",
+    "position": "18% 44%",
+    "dark": false,
+    "colors": "#bebeeb,#e1c3d8,#b9c2e2,#99acce"
+  },
+  {
+    "title": "Amalfi",
+    "position": "57% 44%",
+    "dark": false,
+    "colors": "#859e9e,#cfd4c2,#adb9aa,#888574"
+  },
+  {
+    "title": "Snowfall",
+    "position": "20% 44%",
+    "dark": false,
+    "colors": "#9c99dc,#d2b4e1,#a59bd0,#a197c4"
+  },
+  {
+    "title": "Hidden Cove",
+    "position": "68% 44%",
+    "dark": false,
+    "colors": "#9cbfd1,#c5c6bc,#68a9a1,#8aa788"
+  },
+  {
+    "title": "Heather Country",
+    "position": "22% 44%",
+    "dark": false,
+    "colors": "#ba666c,#ee906e,#a97975,#8e5d5a"
+  },
+  {
+    "title": "Redwood Trail",
+    "position": "72% 44%",
+    "dark": false,
+    "colors": "#b1a87f,#cebc90,#b8af88,#868259"
+  },
+  {
+    "title": "Pacific Highway",
+    "position": "78% 44%",
+    "dark": true,
+    "colors": "#4d61ad,#a382a8,#876f87,#575d70"
+  },
+  {
+    "title": "Fair Wind",
+    "position": "64% 44%",
+    "dark": false,
+    "colors": "#a29d9a,#d3cec1,#92a19d,#3c7976"
+  },
+  {
+    "title": "Rice Fields",
+    "position": "18% 44%",
+    "dark": false,
+    "colors": "#c29ddc,#e4b1d0,#9992b0,#8b8083"
+  },
+  {
+    "title": "Ring of Fire",
+    "position": "75% 44%",
+    "dark": true,
+    "colors": "#272345,#734463,#c36963,#6b4958"
+  },
+  {
+    "title": "Poppy Meadow",
+    "position": "77% 44%",
+    "dark": false,
+    "colors": "#a9bcdc,#c7d4e7,#bfbeb9,#b49960"
+  },
+  {
+    "title": "Harbor Lights",
+    "position": "24% 44%",
+    "dark": true,
+    "colors": "#5e72b9,#a295d0,#5a69a4,#515b8a"
+  }
+]
