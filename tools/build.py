@@ -45,7 +45,7 @@ starter = "data:image/webp;base64," + b64encode(
 styles = source("layout.css").replace(":root", "html[data-alpine]") + source("search.css")
 surface = source("gallery.css").replace("body[data-dark]", ":host([data-dark])")
 markup = "<style>" + surface + source("surface.css") + "</style>"
-markup += source("surface.html").replace("__WORDMARK__", source("alpine.svg"))
+markup += source("surface.html").replace("__WORDMARK__", source("google-kandinsky.svg"))
 code = source("main.js")
 for name, value in dict(ALBUM=album, PACK=summary, STARTER=starter, CSS=styles, UI=markup).items():
     code = code.replace("__" + name + "__", json.dumps(value, separators=(",", ":")))

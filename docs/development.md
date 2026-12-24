@@ -9,7 +9,7 @@
 | `src/rotation.js` | Hourly selection, gallery, keyboard handling and image transitions |
 | `src/results.js` | Lightweight results backdrop and scroll behavior |
 | `src/album.json` | Scene titles, crop positions, contrast settings and loading colors |
-| `src/surface.html`, `src/alpine.svg`, `src/*.css` | Controls, wordmark and responsive styling |
+| `src/surface.html`, `src/google-kandinsky.svg`, `src/*.css` | Controls, wordmark and responsive styling |
 | `assets/full`, `assets/preview` | Matching WebP pairs numbered 01 through 35 |
 | `tools/build.py` | Deterministic ZIP, script assembly and checksums |
 
@@ -43,6 +43,6 @@ To refresh the README images, run `SCREENSHOTS=1 ENGINE=chromium node tests/brow
 
 1. Install the two output files as described in the [README](../README.md#installation).
 2. Open a new tab, type immediately, and confirm the search field accepts text.
-3. Shift-click Alpine, select a night scene, and confirm the selection survives a reload.
+3. Shift-click the geometric Google wordmark, select a night scene, and confirm the selection survives a reload.
 4. Submit a test search and scroll. Confirm the results remain legible under the pinned header.
 5. Turn off the script and reload. Verify the default page returns.

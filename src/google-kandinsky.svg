@@ -1,0 +1,30 @@
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="437" height="168" viewBox="232 94 437 168" fill="none" stroke-linecap="butt" stroke-linejoin="miter">
+  <title>Google — geometric wordmark</title>
+  <desc>SVG reconstruction of Francesco Vittorioso’s Kandinsky-inspired Google concept. Online reference: https://icanbecreative.com/article/google-logo-redesign-concept. The source design is excluded from the project license.</desc>
+  <g id="G" stroke="#3169B0">
+    <path d="M292.93 115.17 A54.65 54.65 0 0 1 347.58 169.82 V224.47 H292.93 V170.5" stroke-width="0.97"/>
+    <path d="M292.93 115.17 A54.65 54.65 0 1 0 347.58 169.82 H292.445" stroke-width="4.84"/>
+  </g>
+  <g id="yellow-o" stroke="#FBBA1D">
+    <path d="M376.23 237.33 L514.98 98.58" stroke-width="0.97"/>
+    <circle cx="445.18" cy="168.79" r="29.42" stroke-width="4.84"/>
+  </g>
+  <g id="red-o">
+    <path d="M316.6 112.78 L451.2 247.38" stroke="#DD4A38" stroke-width="0.97"/>
+    <circle cx="381.88" cy="177.90" r="31.84" fill="#DD4A38"/>
+    <circle cx="381.88" cy="177.90" r="17.84" fill="#000"/>
+  </g>
+  <g id="l" stroke="#1CA35E">
+    <path d="M545.35 100.8 L664.6 220.05" stroke-width="0.97"/>
+    <path d="M543.25 100.8 V222.42 H664.88" stroke-width="4.84"/>
+  </g>
+  <g id="g" stroke="#3169B0" stroke-width="4.84">
+    <circle cx="508.54" cy="177.80" r="29.42"/>
+    <circle cx="474.43" cy="225.74" r="29.42"/>
+    <path d="M525.68 153.89 L551.74 172.58"/>
+  </g>
+  <g id="e" stroke="#DD4A38">
+    <path d="M607.38 188.31 A29.42 29.42 0 0 1 577.96 217.73" stroke-width="0.97"/>
+    <path d="M577.96 217.73 A29.42 29.42 0 1 1 607.38 188.31 H548.54" stroke-width="4.84"/>
+  </g>
+</svg>

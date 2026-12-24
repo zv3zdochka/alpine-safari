@@ -10,7 +10,9 @@ A new view every hour. The same landscape follows you from the search box to you
 
 </div>
 
-![Alpine home screen with a glass search field over First Lift, a pink mountain sunrise and a red cable car](docs/first-lift.jpg)
+![Geometric Google wordmark and a glass search field over First Lift, a pink mountain sunrise and a red cable car](docs/first-lift.jpg)
+
+<sub>Wordmark concept by [Francesco Vittorioso](https://icanbecreative.com/article/google-logo-redesign-concept) · [Artwork credits](#artwork-and-license)</sub>
 
 | **06 &nbsp; Northern Lights** | **The wallpaper picker** |
 |:---:|:---:|
@@ -42,7 +44,7 @@ You need Safari on macOS and the [Userscripts extension](https://github.com/quoi
 
 2. **Enable Userscripts** in Safari → Settings → Extensions. Open the Userscripts app, locate its script folder and copy `Alpine.user.js` into that folder. Open the extension's toolbar menu once so it refreshes its index. Check that Alpine is enabled.
 3. **Visit [www.google.com](https://www.google.com/)** and allow Userscripts to run on this site. Reload the page. A small preview and an **Import Alpine-35.zip** button should appear.
-4. **Click Import Alpine-35.zip** and select the downloaded ZIP. Keep the tab open while the script verifies and saves the images. The button disappears when the album is ready. Shift-click the Alpine wordmark to open the gallery.
+4. **Click Import Alpine-35.zip** and select the downloaded ZIP. Keep the tab open while the script verifies and saves the images. The button disappears when the album is ready. Shift-click the geometric Google wordmark to open the gallery.
 
 > **Use Alpine for every new tab**<br>
 > In Safari → Settings → General, set **Homepage** to `https://www.google.com/`. Choose **Homepage** for **New tabs open with**. You can make the same choice for new windows. Safari still needs a connection to Google to load the page.
@@ -51,8 +53,8 @@ You need Safari on macOS and the [Userscripts extension](https://github.com/quoi
 
 | Action | Result |
 | --- | --- |
-| Click the Alpine wordmark | Next landscape |
-| Shift-click the wordmark | Open the gallery |
+| Click the Google wordmark | Next landscape |
+| Shift-click the Google wordmark | Open the gallery |
 | ← or → with an empty search box | Previous or next landscape |
 | Click a thumbnail | Select a landscape and restart the hour |
 | Esc | Close the gallery |
@@ -91,7 +93,9 @@ The build produces a matched userscript and ZIP in `dist/`. The script contains 
 
 ## Artwork and license
 
-The landscapes were generated with OpenAI ImageGen and upscaled with Real-ESRGAN. The 6K dimensions refer to the distributed files. The public edition uses its own Alpine wordmark.
+The landscapes were generated with OpenAI ImageGen and upscaled with Real-ESRGAN. The 6K dimensions refer to the distributed files.
+
+**Wordmark credit.** The [SVG](src/google-kandinsky.svg) recreates the Kandinsky-inspired Google concept by **Francesco Vittorioso** from his [Logos — Painter’s Graphic Designer series](https://www.behance.net/gallery/27407069/Logos-Painters-Graphic-Designer). We used the image published online by [icanbecreative](https://icanbecreative.com/article/google-logo-redesign-concept) as the reference. This is an unofficial interpretation of the Google wordmark. The underlying design and Google trademarks are excluded from the project’s Apache 2.0 license.
 
 [Apache License 2.0](LICENSE) · [Notices](NOTICE)
 

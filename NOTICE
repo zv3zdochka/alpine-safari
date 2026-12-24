@@ -7,5 +7,14 @@ The Google and Safari names identify compatible products. Their owners
 retain all rights in their names, marks, interfaces, and services.
 
 The landscape illustrations were generated with OpenAI ImageGen and
-upscaled using Real-ESRGAN. No model weights or third-party logos are
-distributed. The license covers the contributors' rights, where applicable.
+upscaled using Real-ESRGAN. No model weights are distributed.
+
+Third-party artwork in the userscript and screenshots
+The geometric Google wordmark is an SVG reconstruction of a concept by
+Francesco Vittorioso inspired by Wassily Kandinsky.
+Artist's project: https://www.behance.net/gallery/27407069/Logos-Painters-Graphic-Designer
+Online image reference: https://icanbecreative.com/article/google-logo-redesign-concept
+
+The Apache License covers the contributors' rights in the project.
+It grants no rights to the underlying third-party design or trademarks.
+Attribution does not imply endorsement or permission from the artist.

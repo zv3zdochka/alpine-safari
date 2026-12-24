@@ -100,6 +100,17 @@ const options = process.env.BROWSER_PATH
       if (process.env.SCREENSHOTS)
         await page.screenshot({ path: "docs/" + name + ".jpg", quality: 94 });
     };
+    assert.equal(
+      await page.evaluate(() =>
+        testRoot.querySelector(".logo svg").getAttribute("viewBox"),
+      ),
+      "232 94 437 168",
+    );
+    const glow = () =>
+      page.evaluate(
+        () => getComputedStyle(testRoot.querySelector(".logo svg")).filter,
+      );
+    assert.equal(await glow(), "none");
     await shot("first-lift");
     await page.click("input");
     await page.keyboard.type("trail");
@@ -136,6 +147,7 @@ const options = process.env.BROWSER_PATH
     await ready(5);
     await page.reload();
     await ready(5);
+    assert.match(await glow(), /drop-shadow/);
     await shot("aurora");
     await page.setViewportSize({ width: 430, height: 760 });
     assert(

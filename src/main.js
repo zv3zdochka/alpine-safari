@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Alpine
 // @namespace    https://github.com/zv3zdochka/alpine-safari
-// @version      1.0.0
+// @version      1.0.1
 // @description  Bring 35 illustrated landscapes to Google Search in Safari.
 // @license      Apache-2.0
 // @copyright    2026 Alpine contributors
@@ -13,6 +13,9 @@
 // @run-at       document-start
 // @noframes
 // ==/UserScript==
+// The code is Apache-2.0. The Google wordmark is a vector reconstruction of
+// Francesco Vittorioso’s concept, seen at https://icanbecreative.com/article/google-logo-redesign-concept
+// The project license grants no rights to the underlying artwork or marks.
 (() => {
   if (self !== top || location.origin !== "https://www.google.com") return;
   const query = new URLSearchParams(location.search).has("q");

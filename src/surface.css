@@ -55,15 +55,11 @@ main {
   left: 50%;
   transform: translateX(-50%);
   pointer-events: auto;
-  color: #192034;
 }
 .logo svg {
   display: block;
   width: 100%;
   height: auto;
-}
-:host([data-dark]) .logo {
-  color: #fffaf0;
 }
 #status {
   position: absolute;
