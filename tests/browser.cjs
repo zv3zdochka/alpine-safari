@@ -90,6 +90,26 @@ const options = process.env.BROWSER_PATH
     );
     await chooseFile(path.resolve("dist/Alpine-35.zip"));
     await ready(3);
+    // Google may insert the quick actions after the search box has mounted.
+    await page.locator(".alpine-search").evaluate((search) => {
+      search.insertAdjacentHTML(
+        "beforeend",
+        `<div role="listbox"><div role="option">Suggested search</div></div>
+         <div class="ZGM7Rb" jsname="aAMpkb">
+           <div class="CHnH1d"><div class="cmzScf">
+             <div role="button" data-azi="5">Create images</div>
+             <div role="button" data-azi="7">Ask about files</div>
+             <div role="button" data-azi="6">Brainstorm ideas</div>
+             <div role="button" data-azi="8">I'm Feeling Lucky</div>
+           </div></div>
+         </div>`,
+      );
+    });
+    assert.equal(await page.locator("[data-azi]").count(), 4);
+    assert.equal(await page.locator("[data-azi]:visible").count(), 0);
+    assert(await page.locator('[role="option"]').isVisible());
+    assert.equal(await page.locator(".dRYYxd svg:visible").count(), 2);
+    await page.locator('[role="listbox"]').evaluate((node) => node.remove());
     const shot = async (name) => {
       await page.evaluate(
         () =>

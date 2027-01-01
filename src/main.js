@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Alpine
 // @namespace    https://github.com/zv3zdochka/alpine-safari
-// @version      1.0.1
+// @version      1.0.2
 // @description  Bring 35 illustrated landscapes to Google Search in Safari.
 // @license      Apache-2.0
 // @copyright    2026 Alpine contributors

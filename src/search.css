@@ -11,6 +11,8 @@ html[data-alpine]
     [role="contentinfo"],
     #prm,
     .FPdoLc,
+    .alpine-search > :is(.ZGM7Rb, [jsname="aAMpkb"]),
+    .alpine-search [role="button"][data-azi],
     .acUsEb.gwogMd
   ) {
   display: none !important;
